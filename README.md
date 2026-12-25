@@ -1,14 +1,12 @@
-# Rise of Eros Launcher ID
+# Rise of Eros Launcher
 
-Launcher dengan server lokal di HP untuk Rise of Eros client 5.1.200.
-Menu launcher dan Panel GM tersedia dalam Bahasa Indonesia dan English.
+Launcher dengan **server lokal** di HP untuk Rise of Eros, bahasa ID/EN/TH/VI, lengkap dengan Panel GM.
 
-**Download rilis terbaru:** https://github.com/zuubii/rise-of-eros-launcher/releases/latest
+**Download & panduan:** https://eros.zuu-gaming.my.id
+**Rilis terbaru:** https://github.com/zuubii/rise-of-eros-launcher/releases/latest
 
 ## Penting
-- Pasang launcher **timpa** versi lama; jangan uninstall / hapus data (savedata ada di data launcher). Ekspor Savedata dulu.
-- Bukan full offline: server lokal di HP, captcha awal butuh internet.
-- Setting di dalam game masih terpental; pakai Pengaturan di launcher.
-- Cocokkan SHA-256 launcher v1.0: `2911fb0a0fc87ad9d9fea318fa5e89aa93d26499c3ffbf39f878da5e12c993fd`
 
-Detail, bug diketahui, dan mirror Google Drive ada di catatan rilis v1.0.0.
+- Pasang launcher **timpa** versi lama. Jangan uninstall / hapus data — save ada di folder privat launcher, hilang kalau data dihapus.
+- Ini server lokal, bukan full offline: masuk pertama dan unduhan resource tetap butuh internet.
+- Lapor bug lewat Discord: https://discord.gg/PKJzrAUrv6 — ambil role Eros 18+ di #pilih-game, lalu lapor di channel bug-report Eros dengan screenshot/video dan Kirim Log.
